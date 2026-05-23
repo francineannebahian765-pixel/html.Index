@@ -1,0 +1,262 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🌈 UPDATED BACKGROUND ONLY */
+body{
+  background:
+    radial-gradient(circle at top left, #dbeafe, transparent 40%),
+    radial-gradient(circle at top right, #fce7f3, transparent 40%),
+    radial-gradient(circle at bottom, #e0f2fe, transparent 40%),
+    linear-gradient(120deg, #f8fafc, #f1f5f9);
+  color: #1f2937;
+}
+
+/* HEADER */
+header{
+  width: 100%;
+  background: #111827;
+  color: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 10%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo{
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 25px;
+  font-weight: bold;
+}
+
+nav a{
+  color: white;
+  text-decoration: none;
+  margin-left: 30px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+nav a:hover{
+  color: #60a5fa;
+}
+
+/* HERO */
+.hero{
+  min-height: 90vh;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  padding: 50px 10%;
+  background: linear-gradient(to right, #dbeafe, #eff6ff);
+}
+
+.hero-text{
+  max-width: 500px;
+}
+
+.hero-text h1{
+  font-size: 50px;
+  color: #111827;
+}
+
+.hero-text h2{
+  margin-top: 10px;
+  color: #2563eb;
+}
+
+.hero-text p{
+  margin-top: 20px;
+  line-height: 1.8;
+}
+
+.profile-picture img{
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #2563eb;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* ABOUT */
+.about{
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+}
+
+.about h2{
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 40px;
+}
+
+.about-box{
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* PROJECT SECTION */
+.projects-section{
+  padding: 80px 10%;
+  background: #ffffff;
+}
+
+.projects-section h2{
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 40px;
+}
+
+/* PROJECT CARDS */
+.projects{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card{
+  background: linear-gradient(135deg, #111827, #1e3a8a);
+  color: white;
+
+  padding: 30px;
+  border-radius: 20px;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+
+  transition: 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before{
+  content: "";
+  position: absolute;
+  width: 150%;
+  height: 150%;
+  background: rgba(255,255,255,0.05);
+  transform: rotate(25deg);
+  top: -120%;
+  left: -120%;
+  transition: 0.5s;
+}
+
+.card:hover::before{
+  top: -20%;
+  left: -20%;
+}
+
+.card:hover{
+  transform: translateY(-12px) scale(1.03);
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+.card h3{
+  text-align: center;
+  margin-bottom: 18px;
+  font-size: 24px;
+  color: #facc15;
+}
+
+.card ul{
+  padding-left: 22px;
+}
+
+.card ul li{
+  margin-bottom: 10px;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.card ul li::marker{
+  color: #facc15;
+}
+
+/* CONTACT */
+.contact{
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+}
+
+.contact h2{
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 40px;
+}
+
+.contact-box{
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.contact-box p{
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+/* FOOTER */
+footer{
+  background: #111827;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px){
+
+  header{
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text h1{
+    font-size: 35px;
+  }
+
+  .profile-picture{
+    margin-top: 30px;
+  }
+
+  .projects{
+    grid-template-columns: 1fr;
+  }
+}
